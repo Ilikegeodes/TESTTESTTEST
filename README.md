@@ -14,6 +14,8 @@ $\color{#171F48}{\texttt{ :D}}$
 ---
 
 
+<table>
+<tr>
 <td>
   $\color{#419F52}{\texttt{mann do i}}$
   $\color{#419F52}{\texttt{need a ”catch phrase“ now..?}}$
@@ -28,6 +30,25 @@ $\color{#171F48}{\texttt{ :D}}$
 </td>
 </tr>
 </table>
-<br>
-<br>
-<p align="center">
+
+--- 
+
+<table>
+  <tr>
+   <td>
+  $\color{#171F48}{\texttt{ MY }}$ $\color{#419F52}{\texttt{LINKS}}$
+       $\color{#171F48}{\texttt{ !! }}$
+       <br>
+       <br>
+       <a href="https://ilikegeodes/strawpage/"><img src="https://img.shields.io/badge/%20strawpage!-171F48?style=plastic&textColor=white"> </a><br>
+       <a href="https://artfight.net/~BlueberryGuy"><img src="https://img.shields.io/badge/%20artfight!-CF323B?style=plastic&textColor=white"> </a><br>
+       <a href="https://ilikegeodes.atabook.org/"><img src="https://img.shields.io/badge/%20atabook!-6832cf?style=plastic&textColor=white"> </a><br>
+       <a href="https://forms.gle/9bMnbvmW8XufVYS46"><img src="https://img.shields.io/badge/%20toad army!-419F52?style=plastic&textColor=white"> </a>
+   </td>
+  </tr>
+</table>
+
+--- 
+
+
+
