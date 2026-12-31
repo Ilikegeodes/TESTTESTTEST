@@ -48,6 +48,25 @@ $\color{#171F48}{\texttt{ :D}}$
   </tr>
 </table>
 
+---
+
+<table>
+    <tr>
+      <td>
+        $\color{#171F48}{\texttt{My}}$ $\color{#419F52}{\texttt{Bat Friends}}$ $\color{#3A375C}{\texttt{and}}$ $\color{#419F52}{\texttt{Family...}}$ <br>
+        people>>
+        <br>
+        <p align="center"> I work alone.
+        <p align="center"> ...
+        <p align="center"> This is satire, since this repo was 99% not made by me LOL
+          <p align="center">  <a href="https://github.com/sketchyremorse">TYSM Sketchyremorse</a>
+      </td>
+    </tr>
+  </table>
+</p>
+<br>
+<br>
+
 --- 
 
 divider
