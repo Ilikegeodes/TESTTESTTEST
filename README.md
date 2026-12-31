@@ -1,11 +1,17 @@
+<div align="center">
+  
+# Asset Storage:
+
+<div align="center">
+
 <table>
 <tr>
 <td>
 $\color{#171F48}{\texttt{The}}$ $\color{#419F52}{\texttt{Pet Stealer}}$ $\color{#3A375C}{\texttt{of}}$
 <a href="https://github.com/title-town">@titletown</a>
 $\color{#3A375C}{\texttt{and the}}$ $\color{#419F52}{\texttt{Damian Wayne}}$ $\color{#3A375C}{\texttt{of}}$ 
-<a href="https://github.com/Ponytowns-Rewards">@Ponytowns-Awards</a>
-$\color{#171F48}{\texttt{ :D}}$
+<a href="https://github.com/Ponytowns-Rewards">@Ponytowns-Awards</a> + <a href="https://github.com/ponytowndetectivecomicawards">@Ponytowns-DC-awards</a>
+  $\color{#171F48}{\texttt{ :D}}$
 </td>
 </tr>
 </table>
@@ -69,7 +75,7 @@ $\color{#171F48}{\texttt{ :D}}$
 
 --- 
 
-divider
+divider picture
 
   <p align="center">
 <img alt="Untitled96_Restored_20261025130752" src="https://github.com/user-attachments/assets/8cf0426a-bd4d-4027-942f-3c75c95434c7" />
