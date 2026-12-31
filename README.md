@@ -50,5 +50,9 @@ $\color{#171F48}{\texttt{ :D}}$
 
 --- 
 
+divider
+
+  <p align="center">
+<img alt="Untitled96_Restored_20261025130752" src="https://github.com/user-attachments/assets/8cf0426a-bd4d-4027-942f-3c75c95434c7" />
 
 
